@@ -1,4 +1,4 @@
-FROM babashka/babashka:1.12.197-SNAPSHOT-alpine@sha256:fd235d5223d827d5186e9e711c077d5583b95764bf1c22d589b2b3b3c7d55bfe
+FROM babashka/babashka:1.13.233-SNAPSHOT-alpine@sha256:78f76330db1ea8a1196d4ea026b7437e4027ae0203796192a6f8c3945a7e42b7
 
 RUN apk add --no-cache coreutils bash
 WORKDIR /opt/representer
